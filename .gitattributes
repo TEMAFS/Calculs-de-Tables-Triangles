@@ -1,4 +1,3 @@
-
 <html lang="fr">
 <head>
 <meta charset="utf-8" />
@@ -89,4 +88,3 @@ document.getElementById('heronBtn').addEventListener('click', ()=>{
 </script>
 </body>
 </html>
-
